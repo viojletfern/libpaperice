@@ -28,27 +28,19 @@ void center_digit() {
     (void)center;
 }
 
-void is_prime() {
-    int n = 97;
-    bool prime = (n > 1);
-    for (int d = 2; d * d <= n; ++d) {
-        if (n % d == 0) { prime = false; break; }
-    }
-    (void)prime;
-}
-
 extern "C" int noble_vale();
-extern "C" void noble_haven();
-extern "C" void cobalt_fjord();
-extern "C" void lucid_ripple();
+extern "C" void lucid_haven();
+extern "C" void cedar_crescent();
+extern "C" void calm_harbor();
+extern "C" void calm_signal();
 
 int main() {
     is_palindrome();
     collect_triples();
     center_digit();
-    is_prime();
-    noble_haven();
-    cobalt_fjord();
-    lucid_ripple();
+    lucid_haven();
+    cedar_crescent();
+    calm_harbor();
+    calm_signal();
     return noble_vale();
 }
